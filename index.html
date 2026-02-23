@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Java Buzz | Fresh Coffee & Online Orders</title>
+  <meta name="description" content="Enjoy premium coffee, delicious snacks, and easy online ordering at Java Buzz.">
+  <meta name="keywords" content="coffee shop, online coffee order, espresso, latte, cafe near me">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <a href="#" class="logo">brew & bean</a>
+    <div class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#menu">Menu</a>
+      <a href="#blog">Blog</a>
+      <a href="#order">Order</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <main id="main">
+    <!-- HERO (home) -->
+    <section id="home" class="hero">
+      <h1>Slow brew,<br>warm moments</h1>
+      <p>Ethically sourced · Small batch · Crafted daily</p>
+      <div class="hero-buttons">
+        <a href="#order" class="btn btn-primary">Order pickup <i class="fas fa-arrow-right"></i></a>
+        <a href="#menu" class="btn btn-secondary">View menu</a>
+      </div>
+    </section>
+
+    <!-- MENU SNEAK PEEK -->
+    <section id="menu" class="section">
+      <div class="container">
+        <h2 class="section-title">Signature <span>favorites</span></h2>
+        <div class="grid-3">
+          <div class="card">
+            <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?w=600&auto=format&fit=crop" alt="Hazelnut latte with latte art" loading="lazy">
+            <h3>Hazelnut latte</h3>
+            <p>Toasted hazelnut, espresso, silky oat milk.</p>
+            <a href="#" class="read-more">learn more <i class="fas fa-arrow-right"></i></a>
+          </div>
+          <div class="card">
+            <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=600&auto=format&fit=crop" alt="Cold brew in glass" loading="lazy">
+            <h3>Nitro cold brew</h3>
+            <p>24hr steep, nitrogen infusion, naturally sweet.</p>
+            <a href="#" class="read-more">learn more <i class="fas fa-arrow-right"></i></a>
+          </div>
+          <div class="card">
+            <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=600&auto=format&fit=crop" alt="Croissant with coffee" loading="lazy">
+            <h3>Almond croissant</h3>
+            <p>Buttery, flaky, filled with frangipane.</p>
+            <a href="#" class="read-more">learn more <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REAL BLOG DETAIL PAGES (instead of placeholder) -->
+    <section id="blog" class="section" style="padding-top: 0;">
+      <div class="container">
+        <h2 class="section-title">Latest <span>from the blog</span></h2>
+        <div class="grid-2">
+          <article class="card blog-detail" style="padding: 0; background: transparent; box-shadow: none; border: none;">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=800&auto=format&fit=crop" alt="Coffee beans and brew guide" loading="lazy" style="height: 280px;">
+            <div style="padding: 24px 0;">
+              <h3 style="font-size: 2rem;">Pour-over mastery at home</h3>
+              <p class="blog-meta">May 12, 2025 · 5 min read</p>
+              <p style="margin: 16px 0;">Water temperature, grind size, bloom time – we break down the art of pour-over so you can brew like a pro. Our guide includes video and tasting notes.</p>
+              <a href="#" class="read-more">Read full story <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </article>
+          <article class="card blog-detail" style="padding: 0; background: transparent; box-shadow: none; border: none;">
+            <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=800&auto=format&fit=crop" alt="Barista holding fresh coffee" loading="lazy" style="height: 280px;">
+            <div style="padding: 24px 0;">
+              <h3 style="font-size: 2rem;">Meet our roastmaster: Anna</h3>
+              <p class="blog-meta">April 28, 2025 · 4 min read</p>
+              <p style="margin: 16px 0;">Anna travels to origin farms to source our beans. Learn about her journey and why ethical sourcing creates better flavor.</p>
+              <a href="#" class="read-more">Read full story <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ORDER CHECKOUT + FORM VALIDATION -->
+    <section id="order" class="section" style="background: #f9f2eb;">
+      <div class="container">
+        <h2 class="section-title">Pickup <span>order</span></h2>
+        <div class="checkout-form" id="orderForm">
+          <div class="form-group">
+            <label for="name">Full name *</label>
+            <input type="text" id="name" placeholder="Alex Rivera" required>
+            <div class="error-message" id="errorName">Please enter your name</div>
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone number * (e.g. 555-123-4567)</label>
+            <input type="tel" id="phone" placeholder="555-012-3456" required pattern="[0-9]{3}-?[0-9]{3}-?[0-9]{4}">
+            <div class="error-message" id="errorPhone">Enter a valid 10-digit phone (numbers only or with hyphens)</div>
+          </div>
+          <div class="form-group">
+            <label for="items">Order details *</label>
+            <textarea id="items" rows="3" placeholder="e.g. 2 lattes, 1 croissant" required></textarea>
+            <div class="error-message" id="errorItems">Please tell us what you'd like to order</div>
+          </div>
+          <button class="btn-submit" id="submitOrder">Complete pickup request</button>
+          <p style="margin-top: 20px; font-size: 0.9rem; color: #5f4e47;">*We'll text you when order is ready.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- MAP & CONTACT -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section-title">Visit <span>our cafe</span></h2>
+        <div class="map-container" id="mapContainer">
+          <div id="map"></div>
+        </div>
+        <div style="text-align: center; margin-top: 30px; font-size: 1.2rem;">
+          <p><i class="fas fa-map-pin" style="color:#b47c5e;"></i> 123 Coffee Lane, Bean City, CA</p>
+          <p>Open daily 7am–6pm (weekends 8am–4pm)</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Brew & Bean — where coffee meets comfort</p>
+    <div style="margin-top: 20px; font-size: 0.95rem;">
+      <a href="#">Instagram</a> · <a href="#">Facebook</a> · <a href="#">Accessibility</a>
+    </div>
+  </footer>
+<script src="script.js"></script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  </body>
+</html>
